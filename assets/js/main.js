@@ -1,5 +1,5 @@
 /* =========================================================
-   PREVIO — main.js
+   TSUGINO — main.js
    GSAP 3.12.5 + ScrollTrigger / Lenis 1.1.20 / Swiper 11
    ========================================================= */
 (() => {
@@ -161,7 +161,7 @@
   const giant = document.querySelector('.js-giant');
   gsap.to(giant, { xPercent: -50, duration: 100, ease: 'none', repeat: -1 });
 
-  /* ---------- Why PREVIO アコーディオン（Human Eyes: PC mouseenter / SP click） ---------- */
+  /* ---------- Why TSUGINO アコーディオン（Human Eyes: PC mouseenter / SP click） ---------- */
   const whyList = document.querySelector('.js-why');
   const whyItems = whyList ? [...whyList.children] : [];
   let whyActive = 0;
@@ -190,7 +190,7 @@
     head.addEventListener('click', () => { whyActive = i; layoutWhy(); });
   });
 
-  /* ---------- Why PREVIO 横アコーディオン（index-new：Human Eyes の開閉を横方向に） ---------- */
+  /* ---------- Why TSUGINO 横アコーディオン（index-new：Human Eyes の開閉を横方向に） ---------- */
   document.querySelectorAll('.js-why2').forEach((list) => {
     const items = [...list.children];
     const setActive = (i) => items.forEach((item, n) => item.classList.toggle('is-active', n === i));
@@ -292,8 +292,8 @@
 
   /* ---------- Voices（ANA our team slider） ---------- */
   const voices = [
-    { quote: '生成AIに聞いてたどり着いた、”精度が段違い”のAI転職サービス', name: 'Aさん', job: 'ITエンジニア', url: 'https://previo.jp/media/voices/case01', photo: 'assets/images/voice-a.webp', pos: '55% 50%' },
-    { quote: '情報収集のために登録したら、“自分では思いつかない選択肢”を届けてくれた', name: 'Bさん', job: 'カスタマーサクセス', url: 'https://previo.jp/media/voices/case02', photo: 'assets/images/voice-b.webp', pos: '40% 50%' },
+    { quote: '“なぜ自分に合うのか”が書いてあるから、迷わず応募できた', name: 'Cさん', job: '営業職', url: '#', photo: 'assets/images/voice-a.webp', pos: '55% 50%' },
+    { quote: '忙しい毎日でも、届いた求人を眺めるだけで転職活動が前に進んだ', name: 'Dさん', job: 'マーケター', url: '#', photo: 'assets/images/voice-b.webp', pos: '40% 50%' },
   ];
   const tpl = document.getElementById('vSlideTpl');
   document.querySelectorAll('.v-slide').forEach((slide, n) => {

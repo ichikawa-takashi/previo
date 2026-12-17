@@ -1,5 +1,5 @@
 /* =========================================================
-   PREVIO  — style.css
+   TSUGINO  — style.css
    1rem = 10px @ 1440px (PC) / 375px (SP)  ※ Human Eyes の view-ratio 方式
    ========================================================= */
 :root {
@@ -285,7 +285,7 @@ html.show-fixed-header .fixed-header { transform: translateY(0); opacity: 1; tra
 @media (min-width: 800px) { .marquee .c-circle { margin-left: 2.4rem; } }
 
 /* =========================================================
-   Why PREVIO (Human Eyes service accordion)
+   Why TSUGINO (Human Eyes service accordion)
    ========================================================= */
 .why-list { position: relative; border-radius: 3.2rem; overflow: clip; }
 .why-item {
@@ -683,7 +683,7 @@ html.show-fixed-header .fixed-header { transform: translateY(0); opacity: 1; tra
 .c-ch { display: inline-block; will-change: transform; }
 
 /* =========================================================
-   index-new：Why PREVIO 横アコーディオン
+   index-new：Why TSUGINO 横アコーディオン
    Human Eyes の service（角丸 3.2rem・重なり -4rem・expo.out 1s・開いた面は青）を横方向に
    ========================================================= */
 .why2 { position: relative; }
